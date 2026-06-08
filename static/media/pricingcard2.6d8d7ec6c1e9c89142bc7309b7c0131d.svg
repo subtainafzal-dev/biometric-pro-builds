@@ -1,0 +1,28 @@
+<svg width="55" height="55" viewBox="0 0 55 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1.57974" y="1.8157" width="51.5578" height="51.5578" rx="25.7789" stroke="#0F9BFB" stroke-opacity="0.1" stroke-width="1.77778"/>
+<rect x="2.46863" y="2.70459" width="49.78" height="49.78" rx="24.89" fill="url(#paint0_radial_136_1599)"/>
+<rect x="2.91307" y="3.14903" width="48.8911" height="48.8911" rx="24.4456" stroke="#006EC2" stroke-opacity="0.1" stroke-width="0.888889"/>
+<g filter="url(#filter0_d_136_1599)">
+<path d="M17.2042 17.6366C22.8978 22.9197 31.7272 22.8334 37.3165 17.44C32.0334 23.1336 32.1197 31.963 37.5131 37.5523C31.8195 32.2692 22.99 32.3555 17.4008 37.7489C22.6839 32.0553 22.5976 23.2258 17.2042 17.6366Z" fill="url(#paint1_radial_136_1599)"/>
+</g>
+<defs>
+<filter id="filter0_d_136_1599" x="11.8709" y="15.6622" width="30.9755" height="30.9757" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="3.55556"/>
+<feGaussianBlur stdDeviation="2.66667"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0038961 0 0 0 0 0.576623 0 0 0 0 0.896104 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_136_1599"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_136_1599" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_136_1599" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.3586 41.373) rotate(90) scale(29.3346)">
+<stop stop-color="#006EC2"/>
+<stop offset="1" stop-color="#3998E1"/>
+</radialGradient>
+<radialGradient id="paint1_radial_136_1599" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(27.3586 27.5944) rotate(44.44) scale(47.6991)">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#006EC2"/>
+</radialGradient>
+</defs>
+</svg>
